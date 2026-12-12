@@ -568,6 +568,12 @@
       "setlist_found": true,
       "timestamps": []
     },
+    "7OM3oUgGhf0": {
+      "confirmed": false,
+      "count": 0,
+      "setlist_found": false,
+      "timestamps": []
+    },
     "7Q29KTGh7NA": {
       "confirmed": true,
       "count": 0,
@@ -4914,7 +4920,7 @@
     "y-qF7kyOfuM": {
       "confirmed": false,
       "count": 0,
-      "setlist_found": false,
+      "setlist_found": true,
       "timestamps": []
     },
     "yAuHVI6ioMQ": {
