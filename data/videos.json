@@ -911,7 +911,7 @@
     "CHDOQn9DwZ4": {
       "confirmed": false,
       "count": 0,
-      "setlist_found": false,
+      "setlist_found": true,
       "timestamps": []
     },
     "CINyfRW2uPU": {
@@ -4754,6 +4754,12 @@
       "timestamps": []
     },
     "vYHqyHWwfYU": {
+      "confirmed": false,
+      "count": 0,
+      "setlist_found": false,
+      "timestamps": []
+    },
+    "vYquCF_FMC4": {
       "confirmed": false,
       "count": 0,
       "setlist_found": false,
