@@ -214,7 +214,7 @@
     "2bpXuaxNuhM": {
       "confirmed": false,
       "count": 0,
-      "setlist_found": false,
+      "setlist_found": true,
       "timestamps": []
     },
     "2cJoOMy2emA": {
@@ -4104,6 +4104,12 @@
     "niNsbIidZjg": {
       "confirmed": true,
       "count": 0,
+      "timestamps": []
+    },
+    "nn0yHFGbZlw": {
+      "confirmed": false,
+      "count": 0,
+      "setlist_found": false,
       "timestamps": []
     },
     "nnUkDE0sg8I": {
