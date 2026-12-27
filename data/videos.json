@@ -857,7 +857,7 @@
     "BGoYWKR4QVU": {
       "confirmed": false,
       "count": 0,
-      "setlist_found": false,
+      "setlist_found": true,
       "timestamps": []
     },
     "BOH1z_cuciM": {
@@ -4669,6 +4669,12 @@
       "confirmed": false,
       "count": 0,
       "setlist_found": false,
+      "timestamps": []
+    },
+    "tly6bDS35HM": {
+      "confirmed": false,
+      "count": 0,
+      "setlist_found": true,
       "timestamps": []
     },
     "tmXz5ekra_Y": {
