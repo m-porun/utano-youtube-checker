@@ -2370,7 +2370,7 @@
     "TAQHruLp92w": {
       "confirmed": false,
       "count": 0,
-      "setlist_found": false,
+      "setlist_found": true,
       "timestamps": []
     },
     "TD5TAcioSmc": {
@@ -2763,6 +2763,12 @@
     "Ye7HXQ968Rc": {
       "confirmed": true,
       "count": 0,
+      "timestamps": []
+    },
+    "Yj-d2xvCdJ4": {
+      "confirmed": false,
+      "count": 0,
+      "setlist_found": true,
       "timestamps": []
     },
     "Yn7TXpByVeE": {
@@ -3325,6 +3331,12 @@
     "evJFM1s9J6M": {
       "confirmed": true,
       "count": 0,
+      "timestamps": []
+    },
+    "evjbI4_jLNo": {
+      "confirmed": false,
+      "count": 0,
+      "setlist_found": false,
       "timestamps": []
     },
     "f4_KyZea_Mo": {
